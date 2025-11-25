@@ -1,0 +1,4 @@
+Sequence_ID,Length,GC_Content (%),Motif_Positions (CGCG)
+seq1,23,52.17,[13]
+seq2,18,77.78,"[3, 5, 7, 9, 11]"
+seq3,16,0.0,Not Found
